@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://yash-ranjan-124.github.io"><b>✦ Open the animated overview ↗</b></a>
   &nbsp;·&nbsp;
-  <a href="https://x.com/YashasviRanjan">X / @YashasviRanjan</a>
+  <a href="https://www.youtube.com/@YashasviRanjan">YouTube / @YashasviRanjan</a>
   &nbsp;·&nbsp;
   <a href="mailto:yashasvi1ranjan@gmail.com">Email</a>
 </p>
@@ -25,6 +25,10 @@ Full Stack Gen AI & DevOps Engineer at **Rakuten**, Bangalore. JS fanatic, shipp
 | [**HealthlinkApp**](https://github.com/yash-ranjan-124/HealthlinkApp) | Care-journey platform where patients, coaches, providers, admins and research teams share one workspace | Python |
 | [**YR-Framework**](https://github.com/yash-ranjan-124/YR-Framework) | Modular HTTP framework for TypeScript: declared dependencies, inferred types, validated graphs, reverse-order cleanup, zero runtime deps | TypeScript |
 | [**osm_searchengine**](https://github.com/yash-ranjan-124/osm_searchengine) | Searchable map engine for OpenStreetMap and custom geo data, with keyword, semantic and hybrid ranking over local vector tiles | JavaScript |
+
+### `$ play --focus`
+
+🎧 **[YouTube · @YashasviRanjan](https://www.youtube.com/@YashasviRanjan)**: long-form focus music for deep work. Indian classical ragas on sitar (Darbari Kanada, Yaman, Durga) layered with 40 Hz gamma binaural beats, for beating brain fog and getting into flow.
 
 ### `$ stack --top`
 
